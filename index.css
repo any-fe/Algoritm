@@ -1,0 +1,95 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ddd;
+}
+
+.container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.square {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    transition: 0.4s;
+}
+
+.top-left {
+    top: 0;
+    left: 0;
+    background: green;
+}
+
+.top-right {
+    top: 0;
+    right: 0;
+    background: purple;
+}
+
+.bottom-left {
+    bottom: 0;
+    left: 0;
+    background: brown;
+}
+
+.bottom-right {
+    bottom: 0;
+    right: 0;
+    background: blue;
+}
+
+#toggle1,
+#toggle2 {
+    display: none;
+}
+
+.center {
+    width: 70px;
+    height: 70px;
+    background: gray;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#toggle1:checked~.container .top-left {
+    background: red;
+}
+
+#toggle1:checked~.container .top-right {
+    background: orange;
+}
+
+#toggle1:checked~.container .bottom-left {
+    background: yellow;
+}
+
+#toggle1:checked~.container .bottom-right {
+    background: pink;
+}
+
+#toggle2:checked~.container .top-left {
+    background: cyan;
+}
+
+#toggle2:checked~.container .top-right {
+    background: lime;
+}
+
+#toggle2:checked~.container .bottom-left {
+    background: violet;
+}
+
+#toggle2:checked~.container .bottom-right {
+    background: black;
+}
